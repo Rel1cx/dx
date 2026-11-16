@@ -16,17 +16,17 @@
   "type": "module",
   "scripts": {
     "build": "node --run build:pkgs && node --run build:packages",
-    "build:docs": "dprint check && pnpm m run build:docs && dprint fmt",
+    "build:docs": "dprint check && pnpm -r run build:docs && dprint fmt",
     "build:packages": "pnpm -r --stream --filter \"./packages/**\" run build",
     "build:pkgs": "pnpm -r --stream --filter \"./.pkgs/*\" run build",
     "format:check": "dprint check",
     "format:write": "dprint fmt",
     "lint": "node --run lint:publish && node --run lint:ts && node --run lint:text",
-    "lint:publish": "pnpm m run lint:publish",
+    "lint:publish": "pnpm -r run lint:publish",
     "lint:text": "textlint '**/*.md' '**/*.mdx'",
-    "lint:ts": "pnpm m run lint:ts",
+    "lint:ts": "pnpm -r run lint:ts",
     "prepare": "node --run build",
-    "test": "pnpm m run test",
+    "test": "pnpm -r run test",
     "update:version": "tsx ./scripts/update-version.ts"
   },
   "devDependencies": {
