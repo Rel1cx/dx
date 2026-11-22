@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - **tsl-shared**: `isObjectType` no longer treats `symbol`-like types as object types
-- **tsl-shared**: `getFullyQualifiedNameEx` no longer duplicates the namespace when the symbol name equals the namespace itself
+- **tsl-shared**: `getFullyQualifiedName` no longer duplicates the namespace when the symbol name equals the namespace itself
 
 ### Changed
 
