@@ -30,17 +30,17 @@
     "update:version": "tsx ./scripts/update-version.ts"
   },
   "devDependencies": {
-    "@effect/platform-node": "^4.1.2",
+    "@effect/platform-node": "^4.1.5",
     "@local/configs": "workspace:*",
     "@local/eff": "workspace:*",
-    "@textlint-rule/textlint-rule-pattern": "^2.0.2",
+    "@textlint-rule/textlint-rule-pattern": "^2.0.3",
     "@textlint/textlint-plugin-markdown": "^15.8.0",
-    "@tsconfig/node24": "^24.0.5",
-    "@tsconfig/strictest": "^2.0.8",
+    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/strictest": "^2.0.9",
     "@types/node": "^26.6.6",
     "ansis": "^4.5.0",
     "dprint": "^0.57.4",
-    "effect": "^4.1.2",
+    "effect": "^4.1.5",
     "publint": "^0.3.25",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -56,9 +56,9 @@
     "typedoc-plugin-markdown": "^4.14.1",
     "typedoc-plugin-mdn-links": "^5.1.1",
     "typescript": "6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   },
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.21.0",
   "engines": {
     "node": ">=24.0.0"
   }
