@@ -40,8 +40,8 @@
   "devDependencies": {
     "@local/configs": "workspace:*",
     "@tsconfig/node24": "^24.0.6",
-    "@types/node": "^26.6.6",
-    "tsdown": "^0.23.7",
+    "@types/node": "^26.6.11",
+    "tsdown": "^0.23.8",
     "tsl": "^1.0.30"
   },
   "engines": {
